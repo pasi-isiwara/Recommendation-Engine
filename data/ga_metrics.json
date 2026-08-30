@@ -1,0 +1,27 @@
+[
+  {
+    "product_id": "prod_001",
+    "page_views": 1500,
+    "conversions": 120
+  },
+  {
+    "product_id": "prod_002",
+    "page_views": 800,
+    "conversions": 45
+  },
+  {
+    "product_id": "prod_003",
+    "page_views": 250,
+    "conversions": 10
+  },
+  {
+    "product_id": "prod_004",
+    "page_views": 3000,
+    "conversions": 500
+  },
+  {
+    "product_id": "prod_005",
+    "page_views": 100,
+    "conversions": 2
+  }
+]

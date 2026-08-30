@@ -1,0 +1,22 @@
+[
+  {
+    "id": "sup_alpha",
+    "name": "Alpha Corp",
+    "tier": "platinum"
+  },
+  {
+    "id": "sup_beta",
+    "name": "Beta LLC",
+    "tier": "gold"
+  },
+  {
+    "id": "sup_gamma",
+    "name": "Gamma Inc",
+    "tier": "silver"
+  },
+  {
+    "id": "sup_delta",
+    "name": "Delta Co",
+    "tier": "standard"
+  }
+]

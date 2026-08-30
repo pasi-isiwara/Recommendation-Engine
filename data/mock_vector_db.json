@@ -1,0 +1,51 @@
+[
+  {
+    "id": "prod_001",
+    "name": "Wireless Noise Cancelling Headphones",
+    "relevance": 0.92,
+    "supplier_id": "sup_beta",
+    "category": "electronics"
+  },
+  {
+    "id": "prod_002",
+    "name": "Bluetooth Earbuds",
+    "relevance": 0.88,
+    "supplier_id": "sup_delta",
+    "category": "electronics"
+  },
+  {
+    "id": "prod_003",
+    "name": "Over-ear Studio Headphones",
+    "relevance": 0.85,
+    "supplier_id": "sup_alpha",
+    "category": "electronics"
+  },
+  {
+    "id": "prod_004",
+    "name": "Smart Watch with Earbuds",
+    "relevance": 0.65,
+    "supplier_id": "sup_gamma",
+    "category": "electronics"
+  },
+  {
+    "id": "prod_005",
+    "name": "Gaming Headset",
+    "relevance": 0.40,
+    "supplier_id": "sup_alpha",
+    "category": "electronics"
+  },
+  {
+    "id": "prod_006",
+    "name": "Laptop Stand",
+    "relevance": 0.10,
+    "supplier_id": "sup_beta",
+    "category": "accessories"
+  },
+  {
+    "id": "prod_007",
+    "name": "Wireless Mouse",
+    "relevance": 0.15,
+    "supplier_id": "sup_delta",
+    "category": "accessories"
+  }
+]
