@@ -10,9 +10,9 @@ def test_irrelevant_products_dropped(scorer):
     # Relevance is below threshold
     mock_results = [
         {
-            "id": "prod_006",
+            "id": "tour_006",
             "relevance": 0.10,
-            "supplier_id": "sup_beta"
+            "supplier_id": "sup_ceylontravels"
         }
     ]
     ranked = scorer.score_and_rank(mock_results)
@@ -22,23 +22,23 @@ def test_scoring_logic(scorer):
     # Relevance is above threshold
     mock_results = [
         {
-            "id": "prod_001",  # Hero product, Platinum supplier, High GA metrics
+            "id": "tour_001",  # Hero tour, Level A operator, High GA metrics
             "relevance": 0.90,
-            "supplier_id": "sup_alpha" # Platinum
+            "supplier_id": "sup_booklanka" # Level A
         },
         {
-            "id": "prod_004",  # Non-hero, Silver supplier, High GA
+            "id": "tour_004",  # Non-hero, Level C operator, High GA
             "relevance": 0.85,
-            "supplier_id": "sup_gamma" # Silver
+            "supplier_id": "sup_mahathun" # Level C
         }
     ]
     
     ranked = scorer.score_and_rank(mock_results)
     assert len(ranked) == 2
     
-    # prod_001 should rank higher due to hero and supplier tier boosts
-    assert ranked[0]["id"] == "prod_001"
-    assert ranked[1]["id"] == "prod_004"
+    # tour_001 should rank higher due to hero and supplier level boosts
+    assert ranked[0]["id"] == "tour_001"
+    assert ranked[1]["id"] == "tour_004"
     
     # Check breakdown format
     assert "score_breakdown" in ranked[0]

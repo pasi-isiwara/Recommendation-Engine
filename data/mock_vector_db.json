@@ -1,51 +1,42 @@
 [
-  {
-    "id": "prod_001",
-    "name": "Wireless Noise Cancelling Headphones",
-    "relevance": 0.92,
-    "supplier_id": "sup_beta",
-    "category": "electronics"
-  },
-  {
-    "id": "prod_002",
-    "name": "Bluetooth Earbuds",
-    "relevance": 0.88,
-    "supplier_id": "sup_delta",
-    "category": "electronics"
-  },
-  {
-    "id": "prod_003",
-    "name": "Over-ear Studio Headphones",
-    "relevance": 0.85,
-    "supplier_id": "sup_alpha",
-    "category": "electronics"
-  },
-  {
-    "id": "prod_004",
-    "name": "Smart Watch with Earbuds",
-    "relevance": 0.65,
-    "supplier_id": "sup_gamma",
-    "category": "electronics"
-  },
-  {
-    "id": "prod_005",
-    "name": "Gaming Headset",
-    "relevance": 0.40,
-    "supplier_id": "sup_alpha",
-    "category": "electronics"
-  },
-  {
-    "id": "prod_006",
-    "name": "Laptop Stand",
-    "relevance": 0.10,
-    "supplier_id": "sup_beta",
-    "category": "accessories"
-  },
-  {
-    "id": "prod_007",
-    "name": "Wireless Mouse",
-    "relevance": 0.15,
-    "supplier_id": "sup_delta",
-    "category": "accessories"
-  }
+  { "id": "tour_001", "name": "Yala National Park Full Day Safari", "relevance": 0.94, "supplier_id": "sup_booklanka", "category": "wildlife" },
+  { "id": "tour_002", "name": "Udawalawe Elephant Safari (Half Day)", "relevance": 0.88, "supplier_id": "sup_appuhami", "category": "wildlife" },
+  { "id": "tour_003", "name": "Minneriya Elephant Gathering Jeep Safari", "relevance": 0.85, "supplier_id": "sup_lakpura", "category": "wildlife" },
+  { "id": "tour_004", "name": "Wilpattu Leopard Tracking Safari", "relevance": 0.72, "supplier_id": "sup_travellanka", "category": "wildlife" },
+  { "id": "tour_005", "name": "Sinharaja Rainforest Guided Trek", "relevance": 0.55, "supplier_id": "sup_mahathun", "category": "nature" },
+  { "id": "tour_006", "name": "Colombo City Walking Tour", "relevance": 0.18, "supplier_id": "sup_ceylontravels", "category": "city-tours" },
+  { "id": "tour_007", "name": "Airport Transfer: Colombo to Kandy", "relevance": 0.1, "supplier_id": "sup_ceylontravels", "category": "transfers" },
+  { "id": "tour_008", "name": "Kumana National Park Birdwatching Safari", "relevance": 0.81, "supplier_id": "sup_lakpura", "category": "wildlife" },
+  { "id": "tour_009", "name": "Bundala Wetlands Flamingo Safari", "relevance": 0.78, "supplier_id": "sup_booklanka", "category": "wildlife" },
+  { "id": "tour_010", "name": "Yala Block 5 Sunrise Leopard Safari", "relevance": 0.92, "supplier_id": "sup_booklanka", "category": "wildlife" },
+  { "id": "tour_011", "name": "Wasgamuwa Wild Elephant Safari", "relevance": 0.74, "supplier_id": "sup_ceylontravels", "category": "wildlife" },
+  { "id": "tour_012", "name": "Mirissa Blue Whale Watching Cruise", "relevance": 0.69, "supplier_id": "sup_lakpura", "category": "wildlife" },
+  { "id": "tour_013", "name": "Pigeon Island Snorkelling & Reef Life", "relevance": 0.63, "supplier_id": "sup_mahathun", "category": "wildlife" },
+  { "id": "tour_014", "name": "Horton Plains & World's End Hike", "relevance": 0.58, "supplier_id": "sup_booklanka", "category": "nature" },
+  { "id": "tour_015", "name": "Knuckles Range Cloud Forest Trek", "relevance": 0.52, "supplier_id": "sup_lakpura", "category": "nature" },
+  { "id": "tour_016", "name": "Ella Rock Sunrise Hike", "relevance": 0.47, "supplier_id": "sup_appuhami", "category": "nature" },
+  { "id": "tour_017", "name": "Riverston Peak Nature Walk", "relevance": 0.44, "supplier_id": "sup_mahathun", "category": "nature" },
+  { "id": "tour_018", "name": "Madu River Mangrove Boat Safari", "relevance": 0.6, "supplier_id": "sup_travellanka", "category": "nature" },
+  { "id": "tour_019", "name": "White Water Rafting in Kitulgala", "relevance": 0.38, "supplier_id": "sup_travellanka", "category": "adventure" },
+  { "id": "tour_020", "name": "Adam's Peak Night Climb", "relevance": 0.35, "supplier_id": "sup_ceylontravels", "category": "adventure" },
+  { "id": "tour_021", "name": "Kandy to Ella Scenic Train (Reserved Seats)", "relevance": 0.3, "supplier_id": "sup_lakpura", "category": "adventure" },
+  { "id": "tour_022", "name": "Hot Air Balloon over Dambulla", "relevance": 0.33, "supplier_id": "sup_booklanka", "category": "adventure" },
+  { "id": "tour_023", "name": "Canyoning & Abseiling in Kitulgala", "relevance": 0.36, "supplier_id": "sup_appuhami", "category": "adventure" },
+  { "id": "tour_024", "name": "Sigiriya Rock Fortress Guided Climb", "relevance": 0.28, "supplier_id": "sup_booklanka", "category": "cultural" },
+  { "id": "tour_025", "name": "Dambulla Cave Temple Tour", "relevance": 0.24, "supplier_id": "sup_lakpura", "category": "cultural" },
+  { "id": "tour_026", "name": "Temple of the Sacred Tooth Relic Visit", "relevance": 0.22, "supplier_id": "sup_ceylontravels", "category": "cultural" },
+  { "id": "tour_027", "name": "Anuradhapura Ancient City Cycling Tour", "relevance": 0.26, "supplier_id": "sup_travellanka", "category": "cultural" },
+  { "id": "tour_028", "name": "Polonnaruwa Ruins Half Day Tour", "relevance": 0.21, "supplier_id": "sup_mahathun", "category": "cultural" },
+  { "id": "tour_029", "name": "Kandy Cultural Dance Show", "relevance": 0.16, "supplier_id": "sup_appuhami", "category": "cultural" },
+  { "id": "tour_030", "name": "Unawatuna Beach Day with Snorkelling", "relevance": 0.2, "supplier_id": "sup_ceylontravels", "category": "beach" },
+  { "id": "tour_031", "name": "Arugam Bay Surf Lesson (Beginner)", "relevance": 0.18, "supplier_id": "sup_mahathun", "category": "beach" },
+  { "id": "tour_032", "name": "Bentota Water Sports Package", "relevance": 0.19, "supplier_id": "sup_travellanka", "category": "beach" },
+  { "id": "tour_033", "name": "Trincomalee Beach Hopping Tour", "relevance": 0.17, "supplier_id": "sup_appuhami", "category": "beach" },
+  { "id": "tour_034", "name": "Hikkaduwa Turtle Beach & Coral Garden", "relevance": 0.25, "supplier_id": "sup_booklanka", "category": "beach" },
+  { "id": "tour_035", "name": "Galle Fort Heritage Walk", "relevance": 0.15, "supplier_id": "sup_lakpura", "category": "city-tours" },
+  { "id": "tour_036", "name": "Kandy City & Lake Tour", "relevance": 0.14, "supplier_id": "sup_travellanka", "category": "city-tours" },
+  { "id": "tour_037", "name": "Negombo Fish Market & Lagoon Tour", "relevance": 0.12, "supplier_id": "sup_appuhami", "category": "city-tours" },
+  { "id": "tour_038", "name": "Sri Lankan Cooking Class in Colombo", "relevance": 0.11, "supplier_id": "sup_ceylontravels", "category": "food" },
+  { "id": "tour_039", "name": "Ceylon Tea Factory Tour & Tasting", "relevance": 0.13, "supplier_id": "sup_booklanka", "category": "food" },
+  { "id": "tour_040", "name": "Street Food Tour in Pettah", "relevance": 0.09, "supplier_id": "sup_mahathun", "category": "food" }
 ]

@@ -1,7 +1,7 @@
 import json
 import os
 from typing import List, Dict, Any
-from .config import WEIGHTS, RELEVANCE_THRESHOLD, SUPPLIER_TIER_SCORES, MAX_PAGE_VIEWS, MAX_CONVERSIONS
+from .config import WEIGHTS, RELEVANCE_THRESHOLD, SUPPLIER_TIER_SCORES, DEFAULT_SUPPLIER_TIER, MAX_PAGE_VIEWS, MAX_CONVERSIONS
 
 def load_json(filepath: str) -> Any:
     base_path = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -27,8 +27,8 @@ class Scorer:
         return 1.0 if product_id in self.hero_products else 0.0
 
     def _get_supplier_score(self, supplier_id: str) -> float:
-        tier = self.suppliers.get(supplier_id, "standard")
-        return SUPPLIER_TIER_SCORES.get(tier, 0.25)
+        tier = self.suppliers.get(supplier_id, DEFAULT_SUPPLIER_TIER)
+        return SUPPLIER_TIER_SCORES.get(tier, SUPPLIER_TIER_SCORES[DEFAULT_SUPPLIER_TIER])
 
     def _get_popularity_score(self, product_id: str) -> float:
         metrics = self.ga_metrics.get(product_id)

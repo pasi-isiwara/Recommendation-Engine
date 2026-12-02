@@ -1,0 +1,25 @@
+Recommendation Engine.
+Basic parameters(extra to vector search result)
+1)Reviews
+	Google Reviews
+	Booking.com
+	TripAdvisor
+	Agoda
+	Expedia
+	Socialmedia- facebook,instagram,tiktok
+	our side reviews
+
+2)Supplier Level
+
+3)Hero Product
+
+4)location matching based on the user data(this already mapping by vector search?)
+
+5)Quality check- here its checking for the reputations, awards any news, media,hotel chains, actually deepr dive in to the hotel or activity
+
+6)Current climate,whether environment situations.
+
+7)look for recent photos, videos 
+
+local store eke thiyana eka chat ekak patan gaththoth tak gaala save krgmu.
+

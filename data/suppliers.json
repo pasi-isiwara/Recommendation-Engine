@@ -1,22 +1,32 @@
 [
   {
-    "id": "sup_alpha",
-    "name": "Alpha Corp",
-    "tier": "platinum"
+    "id": "sup_booklanka",
+    "name": "Booklanka",
+    "tier": "A"
   },
   {
-    "id": "sup_beta",
-    "name": "Beta LLC",
-    "tier": "gold"
+    "id": "sup_lakpura",
+    "name": "Lakpura",
+    "tier": "A"
   },
   {
-    "id": "sup_gamma",
-    "name": "Gamma Inc",
-    "tier": "silver"
+    "id": "sup_travellanka",
+    "name": "Travel Lanka",
+    "tier": "B"
   },
   {
-    "id": "sup_delta",
-    "name": "Delta Co",
-    "tier": "standard"
+    "id": "sup_ceylontravels",
+    "name": "Ceylon Travels",
+    "tier": "B"
+  },
+  {
+    "id": "sup_mahathun",
+    "name": "Mahathun Travels",
+    "tier": "C"
+  },
+  {
+    "id": "sup_appuhami",
+    "name": "Appuhami Trips",
+    "tier": "C"
   }
 ]

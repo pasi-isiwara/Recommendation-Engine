@@ -10,12 +10,15 @@ WEIGHTS = {
 # Threshold below which products are considered irrelevant and dropped before scoring
 RELEVANCE_THRESHOLD = 0.50
 
+# Supplier levels: A is the highest, C the lowest
 SUPPLIER_TIER_SCORES = {
-    "platinum": 1.0,
-    "gold": 0.75,
-    "silver": 0.5,
-    "standard": 0.25
+    "A": 1.0,
+    "B": 0.6,
+    "C": 0.3
 }
+
+# Level assumed when a supplier is unknown or unlisted
+DEFAULT_SUPPLIER_TIER = "C"
 
 # Max values for normalization of GA metrics
 MAX_PAGE_VIEWS = 3000

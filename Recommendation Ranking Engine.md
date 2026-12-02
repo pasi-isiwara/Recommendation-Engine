@@ -32,7 +32,7 @@ Each product gets one final score from four parts:
 | --- | --- | --- |
 | Relevance | How well the product matches the query (from vector DB) | 50% |
 | Hero product | Is it a featured/promoted product in the CMS? | 20% |
-| Supplier | Is it from a preferred supplier (tier: platinum/gold/…)? | 15% |
+| Supplier | Is it from a preferred supplier (level: A / B / C, A highest)? | 15% |
 | Popularity | Google Analytics views/conversions | 15% |
 
 **Final score = 0.5 × relevance + 0.2 × hero + 0.15 × supplier + 0.15 × popularity**
@@ -48,7 +48,7 @@ No real integrations needed — use **sample data**:
 
 - **Product details** → taken from the existing vector DB (Qdrant), same as the current RAG pipeline.
 - **Hero products** → a small JSON list of promoted product IDs.
-- **Supplier list** → a small JSON list of suppliers with a tier (platinum / gold / silver / standard).
+- **Supplier list** → a small JSON list of suppliers with a level (A / B / C, where A is the highest).
 - **Google Analytics** → a sample export with page views and conversions per product.
 
 Around 30–50 sample products is enough.

@@ -1,27 +1,42 @@
 [
-  {
-    "product_id": "prod_001",
-    "page_views": 1500,
-    "conversions": 120
-  },
-  {
-    "product_id": "prod_002",
-    "page_views": 800,
-    "conversions": 45
-  },
-  {
-    "product_id": "prod_003",
-    "page_views": 250,
-    "conversions": 10
-  },
-  {
-    "product_id": "prod_004",
-    "page_views": 3000,
-    "conversions": 500
-  },
-  {
-    "product_id": "prod_005",
-    "page_views": 100,
-    "conversions": 2
-  }
+  { "product_id": "tour_001", "page_views": 2800, "conversions": 460 },
+  { "product_id": "tour_002", "page_views": 900, "conversions": 60 },
+  { "product_id": "tour_003", "page_views": 400, "conversions": 25 },
+  { "product_id": "tour_004", "page_views": 3000, "conversions": 500 },
+  { "product_id": "tour_005", "page_views": 150, "conversions": 5 },
+  { "product_id": "tour_006", "page_views": 1200, "conversions": 90 },
+  { "product_id": "tour_007", "page_views": 2100, "conversions": 310 },
+  { "product_id": "tour_008", "page_views": 320, "conversions": 18 },
+  { "product_id": "tour_009", "page_views": 260, "conversions": 12 },
+  { "product_id": "tour_010", "page_views": 1850, "conversions": 295 },
+  { "product_id": "tour_011", "page_views": 180, "conversions": 9 },
+  { "product_id": "tour_012", "page_views": 2650, "conversions": 430 },
+  { "product_id": "tour_013", "page_views": 1400, "conversions": 150 },
+  { "product_id": "tour_014", "page_views": 1950, "conversions": 240 },
+  { "product_id": "tour_015", "page_views": 240, "conversions": 14 },
+  { "product_id": "tour_016", "page_views": 880, "conversions": 70 },
+  { "product_id": "tour_017", "page_views": 110, "conversions": 4 },
+  { "product_id": "tour_018", "page_views": 760, "conversions": 95 },
+  { "product_id": "tour_019", "page_views": 540, "conversions": 48 },
+  { "product_id": "tour_020", "page_views": 690, "conversions": 35 },
+  { "product_id": "tour_021", "page_views": 2400, "conversions": 380 },
+  { "product_id": "tour_022", "page_views": 410, "conversions": 22 },
+  { "product_id": "tour_023", "page_views": 300, "conversions": 19 },
+  { "product_id": "tour_024", "page_views": 2900, "conversions": 470 },
+  { "product_id": "tour_025", "page_views": 1600, "conversions": 180 },
+  { "product_id": "tour_026", "page_views": 1750, "conversions": 205 },
+  { "product_id": "tour_027", "page_views": 520, "conversions": 40 },
+  { "product_id": "tour_028", "page_views": 640, "conversions": 55 },
+  { "product_id": "tour_029", "page_views": 980, "conversions": 120 },
+  { "product_id": "tour_030", "page_views": 1100, "conversions": 130 },
+  { "product_id": "tour_031", "page_views": 830, "conversions": 85 },
+  { "product_id": "tour_032", "page_views": 950, "conversions": 105 },
+  { "product_id": "tour_033", "page_views": 470, "conversions": 38 },
+  { "product_id": "tour_034", "page_views": 1250, "conversions": 140 },
+  { "product_id": "tour_035", "page_views": 1500, "conversions": 165 },
+  { "product_id": "tour_036", "page_views": 1050, "conversions": 110 },
+  { "product_id": "tour_037", "page_views": 360, "conversions": 28 },
+  { "product_id": "tour_038", "page_views": 720, "conversions": 88 },
+  { "product_id": "tour_039", "page_views": 1320, "conversions": 155 },
+  { "product_id": "tour_040", "page_views": 450, "conversions": 44 }
 ]
